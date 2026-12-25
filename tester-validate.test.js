@@ -8,7 +8,7 @@ const base = {
   email: 'Ana.Reyes+Pilot@gmail.com',
   city: 'Quezon City',
   phoneModel: 'Samsung Galaxy A15',
-  sports: ['pickleball', 'volleyball'],
+  sports: ['volleyball', 'basketball'],
   age18: true,
   privacyConsent: true,
 };
@@ -21,7 +21,7 @@ test('accepts a Google Play email and normalizes it', () => {
     email: 'ana.reyes+pilot@gmail.com',
     city: 'Quezon City',
     phoneModel: 'Samsung Galaxy A15',
-    sports: ['pickleball', 'volleyball'],
+    sports: ['volleyball', 'basketball'],
     age18: true,
     privacyConsent: true,
   });
@@ -61,8 +61,14 @@ test('rejects dotted junk, a long name, and a duplicate sport is stored once', (
   assert.equal(validateTester({ ...base, email: 'a@b..com' }).ok, false);
   assert.equal(validateTester({ ...base, email: 'a@gmail' }).ok, false);
   assert.equal(validateTester({ ...base, name: 'A'.repeat(81) }).errors.name, 'Name is too long.');
-  const sports = validateTester({ ...base, sports: ['tennis', 'tennis', 'other'] });
-  assert.deepEqual(sports.value && sports.value.sports, ['tennis', 'other']);
+  const sports = validateTester({ ...base, sports: ['badminton', 'badminton', 'volleyball'] });
+  assert.deepEqual(sports.value && sports.value.sports, ['badminton', 'volleyball']);
+});
+
+test('rejects pickleball and other paused sports', () => {
+  assert.equal(validateTester({ ...base, sports: ['pickleball'] }).ok, false);
+  assert.equal(validateTester({ ...base, sports: ['tennis'] }).ok, false);
+  assert.match(validateTester({ ...base, sports: ['pickleball'] }).errors.sports, /list/);
 });
 
 test('a filled honeypot is flagged and does not block a valid form', () => {
