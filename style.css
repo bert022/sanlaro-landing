@@ -74,7 +74,7 @@ a{color:inherit}
   background:#fff;border:1px solid var(--line);border-radius:999px;
   padding:.45rem .85rem;font-weight:600;font-size:.92rem
 }
-.perk-row li{border-radius:14px}
+.perk-row li{border-radius:14px;max-width:100%;line-height:1.4}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
 .fine{margin-top:.9rem;color:var(--slate);font-size:.92rem}
 .section{padding:1.4rem 0 2.4rem}
@@ -104,7 +104,7 @@ a{color:inherit}
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;
   padding:1.4rem 1.3rem;background:linear-gradient(135deg,#fff 0%,#f7fee7 100%);
 }
-.cta-band p{color:var(--slate);margin-top:.4rem;max-width:38rem}
+.cta-band p{color:var(--slate);margin-top:.4rem;max-width:42rem}
 .site-footer{border-top:1px solid var(--line);padding:1.4rem 0 1.8rem;margin-top:1rem}
 .footer-inner{display:flex;flex-direction:column;gap:.7rem}
 .footer-brand{font-weight:800}
