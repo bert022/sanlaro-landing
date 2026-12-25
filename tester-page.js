@@ -65,6 +65,8 @@ function showFormError(message) {
 /** @param {string} email */
 function showSuccess(email) {
   if (form instanceof HTMLFormElement) form.hidden = true;
+  const intro = document.querySelector('#tester-intro');
+  if (intro instanceof HTMLElement) intro.hidden = true;
   if (success instanceof HTMLElement) success.hidden = false;
   if (successText) {
     successText.textContent =

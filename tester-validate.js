@@ -1,5 +1,5 @@
-/** Sports a tester can tick on https://sanlaro.com/become-a-tester. Keep in step with firestore.rules. */
-export const SPORTS = ['pickleball', 'badminton', 'volleyball', 'basketball', 'tennis', 'other'];
+/** Sports a tester can tick on https://sanlaro.com/become-a-tester/. Pickleball is paused. */
+export const SPORTS = ['volleyball', 'basketball', 'badminton'];
 
 /** Best-effort gap between submit attempts in one browser. Rules still allow only one row per email. */
 export const SUBMIT_GAP_MS = 60_000;
