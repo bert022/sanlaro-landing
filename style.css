@@ -51,17 +51,36 @@ a{color:inherit}
 .btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}
 .hero{padding:3.2rem 0 2.2rem}
 .hero-grid{display:grid;gap:1.5rem}
-.hero-card{
-  background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);
-  padding:1.3rem 1.25rem 1.2rem
+.hero-band{
+  background:
+    radial-gradient(900px 420px at 78% 18%,rgba(132,204,22,.18),transparent 55%),
+    radial-gradient(700px 380px at 12% 80%,rgba(15,23,42,.55),transparent 60%),
+    #0B1220;
+  color:#fff;
 }
-.hero-card-kicker{font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--lime-deep)}
-.hero-card h2{font-size:1.45rem;margin:.25rem 0 .2rem}
-.hero-card-meta,.hero-card-note{color:var(--slate);font-size:.92rem}
-.hero-card ul{list-style:none;padding:0;margin:1rem 0;display:flex;flex-direction:column;gap:.55rem}
-.hero-card li{display:flex;justify-content:space-between;gap:.8rem;padding:.7rem .8rem;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
-.hero-card li span{color:var(--slate);font-size:.88rem}
-.hero-card li b{font-size:.9rem;text-align:right}
+.hero-band .hero{padding:2.6rem 0 2.4rem}
+.hero-band .eyebrow{color:#BEF264}
+.hero-band h1{color:#fff;max-width:14ch;text-shadow:0 2px 18px rgba(6,11,20,.55)}
+.hero-band .lede,.hero-band .fine{color:#CBD5E1}
+.hero-band .sport-row li{
+  background:rgba(15,23,42,.72);border-color:rgba(148,163,184,.28);color:#F8FAFC
+}
+.hero-band .btn-ghost{background:transparent;border-color:rgba(226,232,240,.4);color:#F8FAFC}
+.hero-stage{
+  margin:0;position:relative;border-radius:24px;overflow:hidden;
+  background:#0B1220;border:1px solid rgba(148,163,184,.22);
+  box-shadow:0 24px 50px rgba(6,11,20,.35);
+  aspect-ratio:5 / 4;
+}
+.hero-stage canvas{
+  display:block;width:100%;height:100%;
+  touch-action:pan-y;background:#0B1220
+}
+.hero-stage-caption{
+  position:absolute;left:12px;bottom:10px;margin:0;
+  font-size:.75rem;font-weight:600;letter-spacing:.03em;
+  color:rgba(226,232,240,.78);pointer-events:none
+}
 .eyebrow{
   display:inline-flex;align-items:center;gap:.4rem;
   font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
@@ -105,6 +124,71 @@ a{color:inherit}
   padding:1.4rem 1.3rem;background:linear-gradient(135deg,#fff 0%,#f7fee7 100%);
 }
 .cta-band p{color:var(--slate);margin-top:.4rem;max-width:38rem}
+.screens{padding-top:2rem}
+.phone-stage{
+  display:grid;gap:1.4rem;justify-items:center;
+  padding:1.2rem .4rem 1.6rem;border-radius:24px;
+  background:
+    radial-gradient(520px 220px at 50% 0%,rgba(132,204,22,.16),transparent 60%),
+    linear-gradient(180deg,#0F172A,#0B1220);
+}
+.phone-card{
+  --rx:0deg;--ry:0deg;--sheen:115deg;
+  position:relative;width:min(320px,88vw);
+  perspective:1100px;padding:18px 0 8px;
+}
+.phone-shell{
+  position:relative;border-radius:30px;padding:9px;
+  background:linear-gradient(145deg,#1E293B,#0B1220 60%);
+  border:1px solid rgba(132,204,22,.55);
+  transform-style:preserve-3d;
+  transform:rotateX(calc(6deg + var(--rx))) rotateY(calc(-9deg + var(--ry)));
+  box-shadow:
+    0 30px 50px -20px rgba(11,18,32,.65),
+    0 0 0 1px rgba(132,204,22,.15),
+    -8px 22px 40px rgba(6,11,20,.35);
+  animation:phone-float 4.6s ease-in-out infinite;
+  transition:transform 420ms cubic-bezier(.2,.8,.2,1);
+  will-change:transform;
+}
+.phone-card-alt .phone-shell{
+  transform:rotateX(calc(6deg + var(--rx))) rotateY(calc(9deg + var(--ry)));
+  animation-delay:-2.1s;
+}
+.phone-card.is-tilting .phone-shell{transition:transform 80ms linear;animation:none}
+.phone-shell img{
+  display:block;width:100%;height:auto;border-radius:22px;background:#fff
+}
+.phone-sheen{
+  position:absolute;inset:0;border-radius:30px;pointer-events:none;
+  background:linear-gradient(var(--sheen),rgba(255,255,255,.14) 0%,rgba(255,255,255,.03) 28%,rgba(255,255,255,0) 48%,rgba(132,204,22,.08) 100%);
+  transform:translateZ(30px);
+  animation:phone-sheen 5.4s linear infinite;
+}
+.phone-shadow{
+  position:absolute;left:8%;right:8%;bottom:28px;height:26px;border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(132,204,22,.45),rgba(132,204,22,0) 70%);
+  transform:translateZ(-60px) rotateX(70deg);filter:blur(2px);
+  animation:phone-float 4.6s ease-in-out infinite;
+}
+.phone-card-alt .phone-shadow{animation-delay:-2.1s}
+.phone-chip{
+  position:absolute;right:-10px;top:4px;margin:0;
+  background:#84CC16;color:#0B1220;font-weight:700;font-size:.75rem;
+  padding:.38rem .65rem;border-radius:999px;
+  box-shadow:0 10px 20px rgba(6,11,20,.35);
+  transform:translateZ(55px);
+}
+.phone-label{margin:.85rem 0 0;text-align:center;color:#CBD5E1;font-size:.88rem;font-weight:600}
+@keyframes phone-float{
+  0%,100%{translate:0 0}
+  50%{translate:0 -10px}
+}
+@keyframes phone-sheen{
+  0%{filter:brightness(1)}
+  50%{filter:brightness(1.08)}
+  100%{filter:brightness(1)}
+}
 .site-footer{border-top:1px solid var(--line);padding:1.4rem 0 1.8rem;margin-top:1rem}
 .footer-inner{display:flex;flex-direction:column;gap:.7rem}
 .footer-brand{font-weight:800}
@@ -196,9 +280,14 @@ body.legal .legal-main{
   .feature-grid{grid-template-columns:repeat(2,1fr)}
   .split-grid{grid-template-columns:repeat(2,1fr)}
 }
-#features,#pilot,#signup,#how,#main{scroll-margin-top:96px}
+#features,#screens,#pilot,#signup,#how,#main{scroll-margin-top:96px}
+@media (min-width:720px){
+  .phone-stage{grid-template-columns:repeat(2,minmax(0,1fr));align-items:end}
+  .hero-stage{aspect-ratio:16 / 9}
+}
 @media (min-width:960px){
-  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:2rem}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:2rem}
+  .hero-stage{aspect-ratio:16 / 9}
   .feature-grid{grid-template-columns:repeat(3,1fr)}
   .tester-layout{grid-template-columns:minmax(0,.95fr) minmax(320px,1.05fr);align-items:start}
   .tester-side{order:1}
@@ -207,11 +296,12 @@ body.legal .legal-main{
 @media (max-width:719px){
   .header-nav a:not(.btn){display:none}
   .hero{padding-top:2rem}
-  .hero h1{max-width:none}
-  .hero-card li{flex-direction:column;gap:.15rem}
-  .hero-card li b{text-align:left}
+  .hero h1,.hero-band h1{max-width:none}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{transition:none!important}
+  .phone-shell,.phone-shadow,.phone-sheen{animation:none!important}
+  .phone-shell,.phone-card-alt .phone-shell{transform:none}
+  .phone-sheen{display:none}
 }
