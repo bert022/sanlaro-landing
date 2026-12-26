@@ -65,10 +65,12 @@ test('rejects dotted junk, a long name, and a duplicate sport is stored once', (
   assert.deepEqual(sports.value && sports.value.sports, ['badminton', 'volleyball']);
 });
 
-test('rejects pickleball and other paused sports', () => {
-  assert.equal(validateTester({ ...base, sports: ['pickleball'] }).ok, false);
+test('accepts pickleball and rejects sports outside the list', () => {
+  const pickle = validateTester({ ...base, sports: ['pickleball'] });
+  assert.equal(pickle.ok, true);
+  assert.deepEqual(pickle.value && pickle.value.sports, ['pickleball']);
   assert.equal(validateTester({ ...base, sports: ['tennis'] }).ok, false);
-  assert.match(validateTester({ ...base, sports: ['pickleball'] }).errors.sports, /list/);
+  assert.match(validateTester({ ...base, sports: ['tennis'] }).errors.sports, /list/);
 });
 
 test('a filled honeypot is flagged and does not block a valid form', () => {

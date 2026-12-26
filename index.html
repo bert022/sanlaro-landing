@@ -5,20 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SanLaro · Ano, Tara?</title>
 <meta name="description" content="Find people to play with and a place to play. First 100 founding testers get lifetime free premium. Organizers get setup help, keep 100% of their fees, and a spotlight on SanLaro's FB &amp; IG pages.">
-<meta name="theme-color" content="#84CC16">
+<meta name="theme-color" content="#0B1220">
 <link rel="canonical" href="https://sanlaro.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SanLaro">
 <meta property="og:title" content="SanLaro · Ano, Tara?">
-<meta property="og:description" content="Find people to play with and a place to play. First 100 founding testers get lifetime free premium. Volleyball, basketball, and badminton in the Philippines.">
+<meta property="og:description" content="Find people to play with and a place to play. First 100 founding testers get lifetime free premium. Volleyball, basketball, badminton, and pickleball in the Philippines.">
 <meta property="og:url" content="https://sanlaro.com/">
 <meta property="og:image" content="https://sanlaro.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="SanLaro · Ano, Tara? Volleyball, basketball, and badminton Android pilot in the Philippines.">
+<meta property="og:image:alt" content="SanLaro · Ano, Tara? Volleyball, basketball, badminton, and pickleball Android pilot in the Philippines.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SanLaro · Ano, Tara?">
-<meta name="twitter:description" content="Find people to play with and a place to play. First 100 founding testers get lifetime free premium. Volleyball, basketball, and badminton in the Philippines.">
+<meta name="twitter:description" content="Find people to play with and a place to play. First 100 founding testers get lifetime free premium. Volleyball, basketball, badminton, and pickleball in the Philippines.">
 <meta name="twitter:image" content="https://sanlaro.com/assets/og-image.png">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
@@ -27,13 +27,74 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
+<svg class="svg-sprite" aria-hidden="true" focusable="false">
+  <symbol id="icon-volleyball" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 3c2.4 3.2 2.4 14.8 0 18"/>
+    <path d="M4.2 8.2c4.6 1.4 11 1.4 15.6 0"/>
+    <path d="M4.2 15.8c4.6-1.4 11-1.4 15.6 0"/>
+  </symbol>
+  <symbol id="icon-basketball" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 3v18M3 12h18"/>
+    <path d="M5.2 6.2c3.4 2.4 3.4 9.2 0 11.6"/>
+    <path d="M18.8 6.2c-3.4 2.4-3.4 9.2 0 11.6"/>
+  </symbol>
+  <symbol id="icon-badminton" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+    <circle cx="12" cy="5.6" r="2.3"/>
+    <path d="M9.8 7.4 7.2 20.2h9.6L14.2 7.4"/>
+    <path d="M8.4 14.2h7.2M7.8 17.2h8.4"/>
+  </symbol>
+  <symbol id="icon-pickleball" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+    <circle cx="8.2" cy="9.2" r="4.4"/>
+    <circle cx="6.8" cy="8.2" r=".55" fill="currentColor" stroke="none"/>
+    <circle cx="9.4" cy="8.2" r=".55" fill="currentColor" stroke="none"/>
+    <circle cx="8.1" cy="10.4" r=".55" fill="currentColor" stroke="none"/>
+    <path d="M14.2 4.8h4.4c.8 0 1.4.6 1.4 1.4v6.2c0 1.6-1.4 2.8-3.6 2.8s-3.6-1.2-3.6-2.8V6.2c0-.8.6-1.4 1.4-1.4z"/>
+    <path d="M16.4 15.2v4.6"/>
+  </symbol>
+  <symbol id="court-volleyball" viewBox="0 0 180 90" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="8" y="10" width="164" height="70"/>
+    <path d="M90 10v70"/>
+    <path d="M58 10v70M122 10v70"/>
+  </symbol>
+  <symbol id="court-basketball" viewBox="0 0 188 100" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="8" y="8" width="172" height="84"/>
+    <circle cx="94" cy="50" r="12"/>
+    <path d="M94 8v84"/>
+    <rect x="8" y="32" width="28" height="36"/>
+    <rect x="152" y="32" width="28" height="36"/>
+    <circle cx="36" cy="50" r="10"/>
+    <circle cx="152" cy="50" r="10"/>
+    <path d="M8 18c28 0 42 14 42 32s-14 32-42 32"/>
+    <path d="M180 18c-28 0-42 14-42 32s14 32 42 32"/>
+  </symbol>
+  <symbol id="court-badminton" viewBox="0 0 200 92" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="8" y="8" width="184" height="76"/>
+    <rect x="18" y="8" width="164" height="76"/>
+    <path d="M100 8v76"/>
+    <path d="M72 8v76M128 8v76"/>
+    <path d="M8 28h184M8 64h184"/>
+    <path d="M18 46h64M118 46h64"/>
+  </symbol>
+  <symbol id="court-pickleball" viewBox="0 0 180 90" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="8" y="10" width="164" height="70"/>
+    <path d="M90 10v70"/>
+    <path d="M62 10v70M118 10v70"/>
+    <path d="M8 45h54M118 45h54"/>
+  </symbol>
+</svg>
+
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/">
-      <img src="/assets/logo.svg" width="168" height="77" alt="SanLaro. Ano, Tara?">
+      <span class="brand-plate">
+        <img src="/assets/logo.svg" width="168" height="77" alt="SanLaro. Ano, Tara?">
+      </span>
     </a>
     <nav class="header-nav" aria-label="Primary">
       <a href="#screens">Screens</a>
@@ -45,16 +106,17 @@
 </header>
 
 <main id="main">
-  <section class="hero-band">
+  <section class="hero-band" data-anim>
     <div class="hero wrap hero-grid">
-      <div class="hero-copy">
+      <div class="hero-copy" data-reveal>
         <p class="eyebrow">Philippine Android pilot · 18+</p>
         <h1>Find people to play with and a place to play.</h1>
-        <p class="lede">SanLaro helps volleyball, basketball, and badminton players and organizers fill sessions, split teams, keep score, and share verified results.</p>
+        <p class="lede">SanLaro helps volleyball, basketball, badminton, and pickleball players and organizers fill sessions, split teams, keep score, and share verified results.</p>
         <ul class="sport-row" aria-label="Sports in the pilot">
           <li>Volleyball</li>
           <li>Basketball</li>
           <li>Badminton</li>
+          <li>Pickleball</li>
         </ul>
         <div class="hero-actions">
           <a class="btn" href="/become-a-tester/">Become a tester</a>
@@ -63,98 +125,239 @@
         <p class="fine">Free Google Play testing on Android. iPhone testing is not open yet.</p>
       </div>
       <figure class="hero-stage">
-        <canvas id="hero-3d" width="960" height="540" aria-label="Animated 3D volleyball, basketball, and badminton shuttlecock orbiting a glowing SanLaro core"></canvas>
-        <figcaption class="hero-stage-caption">Volleyball · Basketball · Badminton</figcaption>
+        <canvas id="hero-3d" width="960" height="540" aria-label="Animated 3D volleyball, basketball, badminton shuttlecock, and pickleball with paddle orbiting a glowing SanLaro core"></canvas>
+        <figcaption class="hero-stage-caption">Volleyball · Basketball · Badminton · Pickleball</figcaption>
       </figure>
     </div>
+    <div class="hero-base-line" aria-hidden="true"></div>
   </section>
 
-  <section class="section wrap screens" id="screens" aria-labelledby="screens-title">
-    <div class="section-head">
-      <h2 id="screens-title">SanLaro in action</h2>
-      <p>Join a session or book a court — volleyball, basketball, and badminton.</p>
+  <div class="speed-stripes speed-stripes--dark" aria-hidden="true"></div>
+
+  <section class="sport-pills-band wrap" data-dupr-group>
+    <div class="sport-pills" role="group" aria-label="Choose a sport">
+      <button type="button" class="sport-pill" data-sport-pill="volleyball" aria-pressed="false">
+        <svg class="sport-pill-icon" aria-hidden="true"><use href="#icon-volleyball"/></svg>
+        Volleyball
+      </button>
+      <button type="button" class="sport-pill" data-sport-pill="basketball" aria-pressed="false">
+        <svg class="sport-pill-icon" aria-hidden="true"><use href="#icon-basketball"/></svg>
+        Basketball
+      </button>
+      <button type="button" class="sport-pill" data-sport-pill="badminton" aria-pressed="false">
+        <svg class="sport-pill-icon" aria-hidden="true"><use href="#icon-badminton"/></svg>
+        Badminton
+      </button>
+      <button type="button" class="sport-pill" data-sport-pill="pickleball" aria-pressed="false">
+        <svg class="sport-pill-icon" aria-hidden="true"><use href="#icon-pickleball"/></svg>
+        Pickleball
+      </button>
     </div>
-    <div class="phone-stage">
-      <article class="phone-card" data-phone-card>
-        <div class="phone-shadow" aria-hidden="true"></div>
-        <div class="phone-shell">
-          <img src="/assets/session-join.webp" width="780" height="593" alt="SanLaro session screen with Bring a guest, I'm in, Add to calendar, and Invite a guest.">
-          <div class="phone-sheen" aria-hidden="true"></div>
+    <aside class="dupr-callout" id="dupr-hero" data-dupr-callout hidden>
+      <p class="sport-label"><span>PICKLEBALL · DUPR</span></p>
+      <p>Official DUPR integration — rolling out soon for pickleball ratings &amp; match sync.</p>
+      <button type="button" class="dupr-close" data-dupr-close aria-label="Close DUPR note">×</button>
+    </aside>
+  </section>
+
+  <section class="section screens" id="screens" aria-labelledby="screens-title" data-anim>
+    <svg class="court-motif motif-on-dark" viewBox="0 0 180 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-volleyball"/></svg>
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 id="screens-title">SanLaro in action</h2>
+        <p>Join a session or book a court — volleyball, basketball, badminton, and pickleball.</p>
+      </div>
+      <div class="showcase-tabs" role="group" aria-label="Showcase focus">
+        <button type="button" data-showcase-tab="all" aria-pressed="true">All four</button>
+        <button type="button" data-showcase-tab="open-play" aria-pressed="false">Open play</button>
+        <button type="button" data-showcase-tab="booking" aria-pressed="false">Court booking</button>
+        <button type="button" data-showcase-tab="scoreboard" aria-pressed="false">Scoreboard</button>
+        <button type="button" data-showcase-tab="pickleball" aria-pressed="false">Pickleball</button>
+      </div>
+      <div class="showcase-stage" data-showcase data-focus="all">
+        <div class="showcase-bloom" aria-hidden="true"></div>
+        <div class="showcase-beams" aria-hidden="true"></div>
+        <div class="showcase-floor" aria-hidden="true"></div>
+        <div class="hud-chips" aria-hidden="true">
+          <span class="hud-chip hud-chip--lime">Ano, Tara?</span>
+          <span class="hud-chip"><i class="live-dot"></i> Live scoring</span>
+          <span class="hud-chip">Balanced teams</span>
+          <span class="hud-chip">Verified results &amp; ranks</span>
         </div>
-        <p class="phone-chip">I'm in</p>
-        <p class="phone-label">Session join</p>
-      </article>
-      <article class="phone-card phone-card-alt" data-phone-card>
-        <div class="phone-shadow" aria-hidden="true"></div>
-        <div class="phone-shell">
-          <img src="/assets/venue-booking.webp" width="780" height="726" alt="SanLaro Book a court screen with Solo and Group, Court 1 and Court 2, day chips, and time slots.">
-          <div class="phone-sheen" aria-hidden="true"></div>
+        <div class="showcase-cards">
+          <article class="showcase-card" data-showcase-card="open-play" tabindex="0" aria-current="false">
+            <div class="card-rail" aria-hidden="true"></div>
+            <div class="card-sheen" aria-hidden="true"></div>
+            <p class="card-kicker"><i class="live-dot"></i> OPEN PLAY · VOLLEYBALL</p>
+            <h3>Live open play &amp; session roster</h3>
+            <svg class="mini-court" viewBox="0 0 180 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+              <use href="#court-volleyball"/>
+              <circle class="dot-a" cx="40" cy="32" r="4"/>
+              <circle class="dot-a" cx="48" cy="58" r="4"/>
+              <circle class="dot-b" cx="132" cy="32" r="4"/>
+              <circle class="dot-b" cx="140" cy="58" r="4"/>
+            </svg>
+            <div class="team-badges">
+              <span class="badge-a">Team A</span>
+              <span>vs</span>
+              <span class="badge-b">Team B</span>
+            </div>
+            <p class="meter-label">Session roster</p>
+            <div class="seg-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="card-foot">Claim a spot in open play</p>
+            <p class="card-tagline">Ano, Tara?</p>
+          </article>
+
+          <article class="showcase-card" data-showcase-card="booking" tabindex="0" aria-current="false">
+            <div class="card-rail" aria-hidden="true"></div>
+            <div class="card-sheen" aria-hidden="true"></div>
+            <p class="card-kicker">BOOK A COURT · BASKETBALL</p>
+            <h3>Instant court booking</h3>
+            <svg class="mini-court" viewBox="0 0 188 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-basketball"/></svg>
+            <div class="chip-row">
+              <span>Court 1</span>
+              <span>Court 2</span>
+              <span>Solo · Group</span>
+            </div>
+            <div class="slot-pills" aria-hidden="true">
+              <span>8:00 AM</span><span>9:00 AM</span><span>10:00 AM</span>
+              <span>6:00 PM</span><span>7:00 PM</span><span>8:00 PM</span>
+            </div>
+            <p class="wallet-badge">Direct e-wallet / bank QR</p>
+          </article>
+
+          <article class="showcase-card" data-showcase-card="scoreboard" tabindex="0" aria-current="false">
+            <div class="card-rail" aria-hidden="true"></div>
+            <div class="card-sheen" aria-hidden="true"></div>
+            <p class="card-kicker">MATCH NIGHT · BADMINTON</p>
+            <h3>Scoreboard &amp; club action</h3>
+            <svg class="mini-court mini-court--badminton" viewBox="0 0 200 92" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+              <use href="#court-badminton"/>
+              <circle class="shuttle-arc" cx="70" cy="30" r="3.2"/>
+            </svg>
+            <div class="varsity-board">
+              <p>TEAM A VS TEAM B</p>
+              <div class="point-blocks" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i>
+                <b></b>
+                <i class="alt"></i><i class="alt"></i><i class="alt"></i><i class="alt"></i>
+              </div>
+            </div>
+            <div class="chip-row">
+              <span>Live scoring</span>
+              <span>Balanced teams</span>
+              <span>Verified results &amp; ranks</span>
+            </div>
+            <p class="card-foot">Share cards after the game</p>
+            <p class="squad-ready">Squad Ready</p>
+          </article>
+
+          <article class="showcase-card" data-showcase-card="pickleball" tabindex="0" aria-current="false">
+            <div class="card-rail" aria-hidden="true"></div>
+            <div class="card-sheen" aria-hidden="true"></div>
+            <p class="card-kicker">PICKLEBALL · DUPR</p>
+            <h3>Pickleball · DUPR Ready</h3>
+            <svg class="mini-court" viewBox="0 0 180 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+              <use href="#court-pickleball"/>
+            </svg>
+            <div class="pickle-kit" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#icon-pickleball"/></svg>
+            </div>
+            <p class="dupr-ready-chip">Pickleball · DUPR Ready</p>
+            <p class="card-foot">Official DUPR integration — rolling out soon for pickleball ratings &amp; match sync.</p>
+          </article>
         </div>
-        <p class="phone-chip">Book a court</p>
-        <p class="phone-label">Court booking</p>
-      </article>
+      </div>
+      <p class="showcase-caption">Stylized illustration of SanLaro features. Tap a card or use the tabs to bring it forward.</p>
+      <aside class="dupr-callout" id="dupr-showcase" hidden>
+        <p class="sport-label"><span>PICKLEBALL · DUPR</span></p>
+        <p>Official DUPR integration — rolling out soon for pickleball ratings &amp; match sync.</p>
+        <button type="button" class="dupr-close" data-dupr-close aria-label="Close DUPR note">×</button>
+      </aside>
     </div>
   </section>
 
-  <section class="section wrap" id="features" aria-labelledby="features-title">
-    <div class="section-head">
-      <h2 id="features-title">Built for game day</h2>
-      <p>Open play, groups, and match night — in one place.</p>
+  <div class="speed-stripes speed-stripes--flip" aria-hidden="true"></div>
+
+  <section class="section features-band" id="features" aria-labelledby="features-title" data-dupr-group data-anim>
+    <svg class="court-motif motif-on-dark" viewBox="0 0 188 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-basketball"/></svg>
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 id="features-title">Built for game day</h2>
+        <p>Open play, groups, and match night — in one place.</p>
+      </div>
+      <div class="sport-pills" role="group" aria-label="Feature sports">
+        <button type="button" class="sport-pill" data-sport-pill="volleyball" aria-pressed="false">Volleyball</button>
+        <button type="button" class="sport-pill" data-sport-pill="basketball" aria-pressed="false">Basketball</button>
+        <button type="button" class="sport-pill" data-sport-pill="badminton" aria-pressed="false">Badminton</button>
+        <button type="button" class="sport-pill" data-sport-pill="pickleball" aria-pressed="false">Pickleball</button>
+      </div>
+      <aside class="dupr-callout" id="dupr-features" data-dupr-callout hidden>
+        <p class="sport-label"><span>PICKLEBALL · DUPR</span></p>
+        <p>Official DUPR integration — rolling out soon for pickleball ratings &amp; match sync.</p>
+        <button type="button" class="dupr-close" data-dupr-close aria-label="Close DUPR note">×</button>
+      </aside>
+      <ul class="feature-grid">
+        <li data-tilt="8" data-reveal>
+          <span class="score-num" aria-hidden="true">01</span>
+          <span class="icon icon-skew" aria-hidden="true"><svg><use href="#icon-volleyball"/></svg></span>
+          <svg class="card-watermark" viewBox="0 0 180 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-volleyball"/></svg>
+          <h3>Slot claiming &amp; waitlists</h3>
+          <p>Claim a spot in open play or a group session. If it’s full, join the waitlist.</p>
+        </li>
+        <li data-tilt="8" data-reveal>
+          <span class="score-num" aria-hidden="true">02</span>
+          <span class="icon icon-skew" aria-hidden="true"><svg><use href="#icon-basketball"/></svg></span>
+          <svg class="card-watermark" viewBox="0 0 188 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-basketball"/></svg>
+          <h3>QR payments to the organizer</h3>
+          <p>Pay the organizer’s QR directly. SanLaro never holds money.</p>
+        </li>
+        <li data-tilt="8" data-reveal>
+          <span class="score-num" aria-hidden="true">03</span>
+          <span class="icon icon-skew" aria-hidden="true"><svg><use href="#icon-badminton"/></svg></span>
+          <svg class="card-watermark" viewBox="0 0 200 92" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-badminton"/></svg>
+          <h3>Balanced teams</h3>
+          <p>Split the roster into fair sides so every game stays competitive.</p>
+        </li>
+        <li data-tilt="8" data-reveal>
+          <span class="score-num" aria-hidden="true">04</span>
+          <span class="icon icon-skew" aria-hidden="true"><svg><use href="#icon-pickleball"/></svg></span>
+          <svg class="card-watermark" viewBox="0 0 180 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-pickleball"/></svg>
+          <h3>Live scoring</h3>
+          <p>Keep the score on court, point by point, while the match is live.</p>
+        </li>
+        <li data-tilt="8" data-reveal>
+          <span class="score-num" aria-hidden="true">05</span>
+          <span class="icon icon-skew" aria-hidden="true"><svg><use href="#icon-volleyball"/></svg></span>
+          <svg class="card-watermark" viewBox="0 0 180 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-volleyball"/></svg>
+          <h3>Verified results &amp; ranks</h3>
+          <p>Confirmed matches move you through Rookie, Starter, Varsity, Pro, Elite, and All-Star.</p>
+        </li>
+        <li data-tilt="8" data-reveal>
+          <span class="score-num" aria-hidden="true">06</span>
+          <span class="icon icon-skew" aria-hidden="true"><svg><use href="#icon-basketball"/></svg></span>
+          <svg class="card-watermark" viewBox="0 0 188 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-basketball"/></svg>
+          <h3>Share cards</h3>
+          <p>Post a verified match or winner card after the game.</p>
+        </li>
+      </ul>
     </div>
-    <ul class="feature-grid">
-      <li>
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
-        </span>
-        <h3>Slot claiming &amp; waitlists</h3>
-        <p>Claim a spot in open play or a group session. If it’s full, join the waitlist.</p>
-      </li>
-      <li>
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><path d="M13 13h3v3h-3zM18 13h2v2h-2zM13 18h2v2h-2zM17 17h3v3h-3z"/></svg>
-        </span>
-        <h3>QR payments to the organizer</h3>
-        <p>Pay the organizer’s QR directly. SanLaro never holds money.</p>
-      </li>
-      <li>
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="2.4"/><circle cx="16" cy="8" r="2.4"/><circle cx="8" cy="16" r="2.4"/><circle cx="16" cy="16" r="2.4"/><path d="M10.2 8h3.6M8 10.2v3.6M16 10.2v3.6M10.2 16h3.6"/></svg>
-        </span>
-        <h3>Balanced teams</h3>
-        <p>Split the roster into fair sides so every game stays competitive.</p>
-      </li>
-      <li>
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 12h3M13 12h3"/></svg>
-        </span>
-        <h3>Live scoring</h3>
-        <p>Keep the score on court, point by point, while the match is live.</p>
-      </li>
-      <li>
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5.1L12 14.8 7.5 17l.9-5.1L4.8 8.3l5-.7L12 3z"/></svg>
-        </span>
-        <h3>Verified results &amp; ranks</h3>
-        <p>Confirmed matches move you through Rookie, Starter, Varsity, Pro, Elite, and All-Star.</p>
-      </li>
-      <li>
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="12" height="14" rx="2"/><path d="M16 9h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-9"/><path d="M7 10h6M7 13h4"/></svg>
-        </span>
-        <h3>Share cards</h3>
-        <p>Post a verified match or winner card after the game.</p>
-      </li>
-    </ul>
   </section>
+
+  <div class="speed-stripes" aria-hidden="true"></div>
 
   <section class="section wrap split" aria-labelledby="who-title">
-    <div class="section-head">
+    <svg class="court-motif motif-on-light" viewBox="0 0 200 92" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-badminton"/></svg>
+    <div class="section-head" data-reveal>
       <h2 id="who-title">Players and organizers</h2>
       <p>Same app. Two jobs on game day.</p>
     </div>
     <div class="split-grid">
-      <article class="card">
-        <h3>Players</h3>
+      <article class="card jersey-card jersey-card--players" data-tilt="6" data-reveal>
+        <div class="jersey-band">
+          <span class="jersey-badge" aria-hidden="true"><svg><use href="#icon-volleyball"/></svg></span>
+          <h3>Players</h3>
+        </div>
         <ul>
           <li>Find a session and claim a slot</li>
           <li>See who’s in, who’s waiting, and who’s up</li>
@@ -162,8 +365,11 @@
           <li>Keep verified results and ranks</li>
         </ul>
       </article>
-      <article class="card">
-        <h3>Organizers</h3>
+      <article class="card jersey-card jersey-card--organizers" data-tilt="6" data-reveal>
+        <div class="jersey-band">
+          <span class="jersey-badge" aria-hidden="true"><svg><use href="#icon-basketball"/></svg></span>
+          <h3>Organizers</h3>
+        </div>
         <ul>
           <li>Open a session and fill the court</li>
           <li>Collect fees on your own QR</li>
@@ -175,21 +381,69 @@
     </div>
   </section>
 
-  <section class="section wrap" id="pilot" aria-labelledby="pilot-title">
-    <div class="cta-band">
-      <div>
-        <p class="eyebrow">Founding testers</p>
-        <h2 id="pilot-title">Join the free Android pilot</h2>
-        <p>First 100 founding testers get lifetime free premium. Organizers get setup help, keep 100% of their fees, and get a spotlight feature on SanLaro's FB &amp; IG pages.</p>
+  <div class="speed-stripes speed-stripes--flip speed-stripes--dark" aria-hidden="true"></div>
+
+  <section class="section pilot-band" id="pilot" aria-labelledby="pilot-title" data-dupr-group data-anim>
+    <svg class="court-motif motif-on-dark" viewBox="0 0 180 90" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-volleyball"/></svg>
+    <div class="wrap">
+      <div class="pilot-layout">
+        <div data-reveal>
+          <p class="sport-label"><span>Founding testers</span></p>
+          <h2 id="pilot-title">Join the free Android pilot</h2>
+          <p class="pilot-lead">First 100 founding testers get lifetime free premium. Organizers get setup help, keep 100% of their fees, and get a spotlight feature on SanLaro's FB &amp; IG pages.</p>
+          <div class="sport-pills" role="group" aria-label="Pilot sports">
+            <button type="button" class="sport-pill" data-sport-pill="volleyball" aria-pressed="false">Volleyball</button>
+            <button type="button" class="sport-pill" data-sport-pill="basketball" aria-pressed="false">Basketball</button>
+            <button type="button" class="sport-pill" data-sport-pill="badminton" aria-pressed="false">Badminton</button>
+            <button type="button" class="sport-pill" data-sport-pill="pickleball" aria-pressed="false">Pickleball</button>
+          </div>
+          <aside class="dupr-callout" id="dupr-pilot" data-dupr-callout hidden>
+            <p class="sport-label"><span>PICKLEBALL · DUPR</span></p>
+            <p>Official DUPR integration — rolling out soon for pickleball ratings &amp; match sync.</p>
+            <button type="button" class="dupr-close" data-dupr-close aria-label="Close DUPR note">×</button>
+          </aside>
+          <ul class="perk-grid">
+            <li>First 100 founding testers get lifetime free premium.</li>
+            <li>Organizers get setup help</li>
+            <li>Keep 100% of their fees</li>
+            <li>Spotlight feature on SanLaro's FB &amp; IG pages</li>
+          </ul>
+          <a class="btn" href="/become-a-tester/">Become a tester</a>
+        </div>
+        <article class="pass-card" data-tilt="12" data-reveal>
+          <div class="pass-stripe" aria-hidden="true"></div>
+          <div class="pass-sheen" aria-hidden="true"></div>
+          <img src="/assets/logo-dark.svg" width="168" height="77" alt="">
+          <p class="sport-label"><span>Founding testers</span></p>
+          <div class="pass-icons" aria-hidden="true">
+            <svg><use href="#icon-volleyball"/></svg>
+            <svg><use href="#icon-basketball"/></svg>
+            <svg><use href="#icon-badminton"/></svg>
+            <svg><use href="#icon-pickleball"/></svg>
+          </div>
+          <p class="pass-sports">Volleyball · Basketball · Badminton · Pickleball</p>
+          <p class="pass-chip">Free Android pilot · 18+</p>
+        </article>
       </div>
-      <a class="btn" href="/become-a-tester/">Become a tester</a>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer" data-dupr-group>
+  <svg class="court-motif motif-on-dark" viewBox="0 0 200 92" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><use href="#court-badminton"/></svg>
   <div class="wrap footer-inner">
-    <p class="footer-brand">SanLaro · Ano, Tara?</p>
+    <p class="footer-brand">SanLaro · Ano, Tara? <span class="lime-dot" aria-hidden="true"></span></p>
+    <div class="sport-pills" role="group" aria-label="Footer sports">
+      <button type="button" class="sport-pill" data-sport-pill="volleyball" aria-pressed="false">Volleyball</button>
+      <button type="button" class="sport-pill" data-sport-pill="basketball" aria-pressed="false">Basketball</button>
+      <button type="button" class="sport-pill" data-sport-pill="badminton" aria-pressed="false">Badminton</button>
+      <button type="button" class="sport-pill" data-sport-pill="pickleball" aria-pressed="false">Pickleball</button>
+    </div>
+    <aside class="dupr-callout" id="dupr-footer" data-dupr-callout hidden>
+      <p class="sport-label"><span>PICKLEBALL · DUPR</span></p>
+      <p>Official DUPR integration — rolling out soon for pickleball ratings &amp; match sync.</p>
+      <button type="button" class="dupr-close" data-dupr-close aria-label="Close DUPR note">×</button>
+    </aside>
     <nav class="footer-nav" aria-label="Footer">
       <a href="/become-a-tester/">Become a tester</a>
       <a href="/privacy/">Privacy Policy</a>
@@ -200,6 +454,6 @@
   </div>
 </footer>
 <script src="/hero-3d.js" defer></script>
-<script src="/phone-tilt.js" defer></script>
+<script src="/sporty-motion.js" defer></script>
 </body>
 </html>
