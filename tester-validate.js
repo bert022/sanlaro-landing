@@ -1,5 +1,5 @@
-/** Sports a tester can tick on https://sanlaro.com/become-a-tester/. Volleyball, basketball, and badminton only. */
-export const SPORTS = ['volleyball', 'basketball', 'badminton'];
+/** Sports a tester can tick on https://sanlaro.com/become-a-tester/. */
+export const SPORTS = ['volleyball', 'basketball', 'badminton', 'pickleball'];
 
 /** Best-effort gap between submit attempts in one browser. Rules still allow only one row per email. */
 export const SUBMIT_GAP_MS = 60_000;
