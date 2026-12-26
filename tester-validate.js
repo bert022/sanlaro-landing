@@ -1,4 +1,4 @@
-/** Sports a tester can tick on https://sanlaro.com/become-a-tester/. Pickleball is paused. */
+/** Sports a tester can tick on https://sanlaro.com/become-a-tester/. Volleyball, basketball, and badminton only. */
 export const SPORTS = ['volleyball', 'basketball', 'badminton'];
 
 /** Best-effort gap between submit attempts in one browser. Rules still allow only one row per email. */
