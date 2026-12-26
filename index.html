@@ -36,6 +36,7 @@
       <img src="/assets/logo.svg" width="168" height="77" alt="SanLaro. Ano, Tara?">
     </a>
     <nav class="header-nav" aria-label="Primary">
+      <a href="#screens">Screens</a>
       <a href="#features">Features</a>
       <a href="#pilot">Pilot</a>
       <a class="btn btn-small" href="/become-a-tester/">Become a tester</a>
@@ -44,33 +45,55 @@
 </header>
 
 <main id="main">
-  <section class="hero wrap hero-grid">
-    <div>
-      <p class="eyebrow">Philippine Android pilot · 18+</p>
-      <h1>Find people to play with and a place to play.</h1>
-      <p class="lede">SanLaro helps volleyball, basketball, and badminton players and organizers fill sessions, split teams, keep score, and share verified results.</p>
-      <ul class="sport-row" aria-label="Sports in the pilot">
-        <li>Volleyball</li>
-        <li>Basketball</li>
-        <li>Badminton</li>
-      </ul>
-      <div class="hero-actions">
-        <a class="btn" href="/become-a-tester/">Become a tester</a>
-        <a class="btn btn-ghost" href="#features">See what’s inside</a>
+  <section class="hero-band">
+    <div class="hero wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Philippine Android pilot · 18+</p>
+        <h1>Find people to play with and a place to play.</h1>
+        <p class="lede">SanLaro helps volleyball, basketball, and badminton players and organizers fill sessions, split teams, keep score, and share verified results.</p>
+        <ul class="sport-row" aria-label="Sports in the pilot">
+          <li>Volleyball</li>
+          <li>Basketball</li>
+          <li>Badminton</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn" href="/become-a-tester/">Become a tester</a>
+          <a class="btn btn-ghost" href="#features">See what’s inside</a>
+        </div>
+        <p class="fine">Free Google Play testing on Android. iPhone testing is not open yet.</p>
       </div>
-      <p class="fine">Free Google Play testing on Android. iPhone testing is not open yet.</p>
+      <figure class="hero-stage">
+        <canvas id="hero-3d" width="960" height="540" aria-label="Animated 3D volleyball, basketball, and badminton shuttlecock orbiting a glowing SanLaro core"></canvas>
+        <figcaption class="hero-stage-caption">Volleyball · Basketball · Badminton</figcaption>
+      </figure>
     </div>
-    <aside class="hero-card" aria-label="Sample open play session">
-      <p class="hero-card-kicker">Saturday open play</p>
-      <h2>Volleyball · Court 2</h2>
-      <p class="hero-card-meta">12 / 12 slots claimed · Waitlist open</p>
-      <ul>
-        <li><span>You're in</span><b>Paid via organizer QR</b></li>
-        <li><span>Teams</span><b>Balanced · Live 18–16</b></li>
-        <li><span>After the match</span><b>Verified result · Share card</b></li>
-      </ul>
-      <p class="hero-card-note">SanLaro never holds money.</p>
-    </aside>
+  </section>
+
+  <section class="section wrap screens" id="screens" aria-labelledby="screens-title">
+    <div class="section-head">
+      <h2 id="screens-title">SanLaro in action</h2>
+      <p>Join a session or book a court — volleyball, basketball, and badminton.</p>
+    </div>
+    <div class="phone-stage">
+      <article class="phone-card" data-phone-card>
+        <div class="phone-shadow" aria-hidden="true"></div>
+        <div class="phone-shell">
+          <img src="/assets/session-join.webp" width="780" height="593" alt="SanLaro session screen with Bring a guest, I'm in, Add to calendar, and Invite a guest.">
+          <div class="phone-sheen" aria-hidden="true"></div>
+        </div>
+        <p class="phone-chip">I'm in</p>
+        <p class="phone-label">Session join</p>
+      </article>
+      <article class="phone-card phone-card-alt" data-phone-card>
+        <div class="phone-shadow" aria-hidden="true"></div>
+        <div class="phone-shell">
+          <img src="/assets/venue-booking.webp" width="780" height="726" alt="SanLaro Book a court screen with Solo and Group, Court 1 and Court 2, day chips, and time slots.">
+          <div class="phone-sheen" aria-hidden="true"></div>
+        </div>
+        <p class="phone-chip">Book a court</p>
+        <p class="phone-label">Court booking</p>
+      </article>
+    </div>
   </section>
 
   <section class="section wrap" id="features" aria-labelledby="features-title">
@@ -176,5 +199,7 @@
     <p class="fine">© SanLaro</p>
   </div>
 </footer>
+<script src="/hero-3d.js" defer></script>
+<script src="/phone-tilt.js" defer></script>
 </body>
 </html>
