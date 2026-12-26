@@ -61,6 +61,9 @@ test('sporty CSS tokens, reduced motion, and no-JS reveal rules exist', () => {
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
   assert.match(css, /\.js \[data-reveal\]/);
   assert.match(css, /\[hidden\]\{display:none!important\}/);
+  assert.match(css, /\.how-tile--navy p\{color:var\(--on-dark-2\)\}/);
+  assert.match(css, /\.how-side \.steps strong\{color:var\(--on-dark\)\}/);
+  assert.match(css, /\.how-side \.steps p\{color:var\(--on-dark-2\)\}/);
 });
 
 test('motion and hero scripts pause cleanly and cover four sports', () => {

@@ -464,7 +464,6 @@ a{color:inherit}
   position:relative
 }
 .how-tile--navy{background:var(--navy);color:var(--on-dark);border-color:var(--navy-3)}
-.how-tile--navy p{color:var(--on-dark-2)}
 .how-num{
   display:inline-grid;place-items:center;width:36px;height:36px;
   background:var(--lime);color:var(--navy);font-weight:800;
@@ -473,6 +472,7 @@ a{color:inherit}
 .how-tile svg{width:22px;height:22px;color:var(--lime-deep);margin-bottom:.35rem}
 .how-tile--navy svg{color:var(--lime-hi)}
 .how-tile p{color:var(--slate);font-size:.92rem;margin-top:.2rem}
+.how-tile--navy p{color:var(--on-dark-2)}
 
 .tester-layout{
   display:grid;gap:1rem;padding-bottom:2rem;
@@ -493,6 +493,7 @@ a{color:inherit}
   border-top:4px solid var(--lime)
 }
 .how-side h2{color:#fff}
+.how-side .steps strong{color:var(--on-dark)}
 .how-side .steps p{color:var(--on-dark-2)}
 .how-side .steps span{background:var(--lime);color:var(--navy)}
 .trust{
