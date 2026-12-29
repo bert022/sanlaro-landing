@@ -112,6 +112,7 @@ a{color:inherit}
   padding:.45rem .85rem;font-weight:600;font-size:.92rem
 }
 .perk-row li{border-radius:14px;max-width:100%;line-height:1.4}
+.pickle-note{margin:.95rem 0 0;max-width:40rem;color:var(--on-dark-2);font-size:.98rem}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
 .fine{margin-top:.9rem;color:var(--slate);font-size:.92rem}
 .section{padding:1.4rem 0 2.4rem;position:relative}

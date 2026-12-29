@@ -3,7 +3,7 @@
 
   const reduceMq = window.matchMedia("(prefers-reduced-motion: reduce)");
   const fineMq = window.matchMedia("(hover: hover) and (pointer: fine)");
-  const DUPR_COPY = "Official DUPR integration — rolling out soon for pickleball ratings & match sync.";
+  const DUPR_COPY = "Pickleball: SanLaro is an official DUPR partner, so ratings use the DUPR rating. DUPR integration is coming soon.";
 
   function setHidden(el, hide) {
     if (!el) return;
